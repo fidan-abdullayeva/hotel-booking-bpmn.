@@ -11,7 +11,7 @@ BPMN 2.0 process diagram for booking a hotel room on Booking.com, modeled with t
 
 ## Repository Files
 
-- `*.bpmn` — Editable BPMN 2.0 source diagram
-- `*.svg` — Vector export of the process diagram
+- `Hotel room booking.bpmn` — Editable BPMN 2.0 source diagram
+- `Hotel room booking.svg` — Vector export of the process diagram
 - `README.md` — Project overview and process summary
 -

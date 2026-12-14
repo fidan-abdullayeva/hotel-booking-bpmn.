@@ -1,6 +1,8 @@
+# Hotel Room Booking — BPMN 2.0 Process Diagram
+
 BPMN 2.0 process diagram for booking a hotel room on Booking.com, modeled with two separate pools (**User** and **Booking.com App**) and cross-boundary **Message Flows**.
 
-![Hotel Room Booking BPMN Diagram](./Hotel room booking.svg).
+![Hotel Room Booking BPMN Diagram](./Hotel%20room%20booking.svg)
 
 ## What Was Modeled
 
